@@ -1,0 +1,8 @@
+name: "muse-agent-safety-review"
+title: "Muse Agent Safety Review"
+description: "Read-only safety review before trusting a skill, repository, pull request, page, file, external message or code proposal. Checks source, license, permissions, dangerous commands, network and telemetry, hidden instructions, credential exposure, cost and privacy, then returns approve, hold or reject with numbered evidence."
+category: "Security and privacy"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
